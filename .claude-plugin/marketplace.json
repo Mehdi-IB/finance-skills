@@ -1,0 +1,21 @@
+{
+  "name": "mehdi-finance-skills",
+  "owner": {
+    "name": "Mehdi-IB"
+  },
+  "metadata": {
+    "description": "Copy of himself65/finance-skills (MIT, commit a085078) in Claude plugin format, pinned for review."
+  },
+  "plugins": [
+    {
+      "name": "finance-market-analysis",
+      "source": "./plugins/market-analysis",
+      "description": "Stock analysis, earnings, estimates, correlations, liquidity, ETFs and options payoff via yfinance."
+    },
+    {
+      "name": "finance-startup-tools",
+      "source": "./plugins/startup-tools",
+      "description": "Start-up analysis from the investor, founder and job-applicant side."
+    }
+  ]
+}

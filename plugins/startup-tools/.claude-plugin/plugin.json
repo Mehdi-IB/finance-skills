@@ -1,0 +1,10 @@
+{
+  "name": "finance-startup-tools",
+  "description": "Start-up analysis from the investor, founder and job-applicant side.",
+  "version": "11.2.1",
+  "author": {
+    "name": "himself65"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/himself65/finance-skills"
+}
