@@ -4,7 +4,7 @@
     "name": "Mehdi-IB"
   },
   "metadata": {
-    "description": "Copy of himself65/finance-skills (MIT, commit a085078) in Claude plugin format, pinned for review."
+    "description": "Pinned copies for review: himself65/finance-skills (MIT, a085078) market-analysis and startup-tools; joellewis/finance_skills (90a62e2) core and wealth-management."
   },
   "plugins": [
     {
@@ -16,6 +16,16 @@
       "name": "finance-startup-tools",
       "source": "./plugins/startup-tools",
       "description": "Start-up analysis from the investor, founder and job-applicant side."
+    },
+    {
+      "name": "core",
+      "source": "./plugins/core",
+      "description": "Return calculations, statistics and time value of money with Python scripts (Joel Lewis)."
+    },
+    {
+      "name": "wealth-management",
+      "source": "./plugins/wealth-management",
+      "description": "Risk (VaR, volatility), asset allocation, factor investing, fixed income, performance attribution, rebalancing, planning (Joel Lewis)."
     }
   ]
 }
